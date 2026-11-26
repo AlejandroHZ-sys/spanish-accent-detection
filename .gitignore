@@ -9,6 +9,7 @@
 data/*
 !data/README.md
 !data/jerarquia_etiquetas.json
+urls.txt
 
 # Entorno e IDE
 .idea/
