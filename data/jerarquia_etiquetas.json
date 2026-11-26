@@ -1,0 +1,591 @@
+{
+  "version": "v1",
+  "descripcion": "Jerarquía de etiquetas del corpus: acento (58) -> país (21) -> región (6) y acento -> macrozona (9). Fuente: Tablas 3.1 y 5.3 del documento del TT.",
+  "paises": {
+    "ESP": {
+      "nombre": "España",
+      "region": "EUROPA"
+    },
+    "GNQ": {
+      "nombre": "Guinea Ecuatorial",
+      "region": "ÁFRICA"
+    },
+    "MEX": {
+      "nombre": "México",
+      "region": "NORTEAMÉRICA"
+    },
+    "GTM": {
+      "nombre": "Guatemala",
+      "region": "CENTROAMÉRICA"
+    },
+    "SLV": {
+      "nombre": "El Salvador",
+      "region": "CENTROAMÉRICA"
+    },
+    "HND": {
+      "nombre": "Honduras",
+      "region": "CENTROAMÉRICA"
+    },
+    "NIC": {
+      "nombre": "Nicaragua",
+      "region": "CENTROAMÉRICA"
+    },
+    "CRI": {
+      "nombre": "Costa Rica",
+      "region": "CENTROAMÉRICA"
+    },
+    "PAN": {
+      "nombre": "Panamá",
+      "region": "CENTROAMÉRICA"
+    },
+    "CUB": {
+      "nombre": "Cuba",
+      "region": "CARIBE"
+    },
+    "DOM": {
+      "nombre": "República Dominicana",
+      "region": "CARIBE"
+    },
+    "PRI": {
+      "nombre": "Puerto Rico",
+      "region": "CARIBE"
+    },
+    "COL": {
+      "nombre": "Colombia",
+      "region": "SUDAMÉRICA"
+    },
+    "VEN": {
+      "nombre": "Venezuela",
+      "region": "SUDAMÉRICA"
+    },
+    "ECU": {
+      "nombre": "Ecuador",
+      "region": "SUDAMÉRICA"
+    },
+    "PER": {
+      "nombre": "Perú",
+      "region": "SUDAMÉRICA"
+    },
+    "BOL": {
+      "nombre": "Bolivia",
+      "region": "SUDAMÉRICA"
+    },
+    "PRY": {
+      "nombre": "Paraguay",
+      "region": "SUDAMÉRICA"
+    },
+    "CHL": {
+      "nombre": "Chile",
+      "region": "SUDAMÉRICA"
+    },
+    "ARG": {
+      "nombre": "Argentina",
+      "region": "SUDAMÉRICA"
+    },
+    "URY": {
+      "nombre": "Uruguay",
+      "region": "SUDAMÉRICA"
+    }
+  },
+  "macrozonas": {
+    "M1": {
+      "nombre": "Castellana",
+      "acentos": [
+        "ESN",
+        "ESC"
+      ]
+    },
+    "M2": {
+      "nombre": "Andaluza-canaria",
+      "acentos": [
+        "ESM",
+        "ECA"
+      ]
+    },
+    "M3": {
+      "nombre": "Ecuatoguineana",
+      "acentos": [
+        "GNQ"
+      ]
+    },
+    "M4": {
+      "nombre": "Mexicana",
+      "acentos": [
+        "MNW",
+        "MNE",
+        "MCE",
+        "MSE"
+      ]
+    },
+    "M5": {
+      "nombre": "Centroamericana",
+      "acentos": [
+        "GOC",
+        "GOR",
+        "SLV",
+        "HNO",
+        "HSU",
+        "HMA",
+        "HTR",
+        "NPA",
+        "NCN",
+        "NCR",
+        "CRI"
+      ]
+    },
+    "M6": {
+      "nombre": "Caribeña",
+      "acentos": [
+        "CUB",
+        "CCE",
+        "COR",
+        "DNO",
+        "DSU",
+        "DCE",
+        "PRI",
+        "PAN",
+        "CCO",
+        "VCA",
+        "MSC"
+      ]
+    },
+    "M7": {
+      "nombre": "Andina",
+      "acentos": [
+        "CPA",
+        "CSA",
+        "CLL",
+        "VAN",
+        "EAN",
+        "ECO",
+        "EAS",
+        "PCO",
+        "PSI",
+        "PSE",
+        "BAN",
+        "BSU"
+      ]
+    },
+    "M8": {
+      "nombre": "Chilena",
+      "acentos": [
+        "CHN",
+        "CHC",
+        "CHS"
+      ]
+    },
+    "M9": {
+      "nombre": "Austral",
+      "acentos": [
+        "ABO",
+        "ALI",
+        "ACE",
+        "ACU",
+        "ANO",
+        "ADE",
+        "APA",
+        "UUR",
+        "UFN",
+        "PUR",
+        "PIN",
+        "BOR"
+      ]
+    }
+  },
+  "acentos": {
+    "ESN": {
+      "pais": "ESP",
+      "nombre": "Septentrional",
+      "macrozona": "M1"
+    },
+    "ESC": {
+      "pais": "ESP",
+      "nombre": "Central",
+      "macrozona": "M1"
+    },
+    "ESM": {
+      "pais": "ESP",
+      "nombre": "Meridional",
+      "macrozona": "M2"
+    },
+    "ECA": {
+      "pais": "ESP",
+      "nombre": "Canaria",
+      "macrozona": "M2"
+    },
+    "GNQ": {
+      "pais": "GNQ",
+      "nombre": "Ecuatoguineano",
+      "macrozona": "M3"
+    },
+    "MNW": {
+      "pais": "MEX",
+      "nombre": "Noroeste",
+      "macrozona": "M4"
+    },
+    "MNE": {
+      "pais": "MEX",
+      "nombre": "Norte/Noreste",
+      "macrozona": "M4"
+    },
+    "MCE": {
+      "pais": "MEX",
+      "nombre": "Centro (Altiplano)",
+      "macrozona": "M4"
+    },
+    "MSC": {
+      "pais": "MEX",
+      "nombre": "Sur-Costeña",
+      "macrozona": "M6"
+    },
+    "MSE": {
+      "pais": "MEX",
+      "nombre": "Sureste/Peninsular",
+      "macrozona": "M4"
+    },
+    "GOC": {
+      "pais": "GTM",
+      "nombre": "Occidental",
+      "macrozona": "M5"
+    },
+    "GOR": {
+      "pais": "GTM",
+      "nombre": "Oriental",
+      "macrozona": "M5"
+    },
+    "SLV": {
+      "pais": "SLV",
+      "nombre": "Salvadoreño general",
+      "macrozona": "M5"
+    },
+    "HNO": {
+      "pais": "HND",
+      "nombre": "Norte",
+      "macrozona": "M5"
+    },
+    "HSU": {
+      "pais": "HND",
+      "nombre": "Sur",
+      "macrozona": "M5"
+    },
+    "HMA": {
+      "pais": "HND",
+      "nombre": "Mantenimiento",
+      "macrozona": "M5"
+    },
+    "HTR": {
+      "pais": "HND",
+      "nombre": "Transición",
+      "macrozona": "M5"
+    },
+    "NPA": {
+      "pais": "NIC",
+      "nombre": "Pacífico",
+      "macrozona": "M5"
+    },
+    "NCN": {
+      "pais": "NIC",
+      "nombre": "Central/Norte",
+      "macrozona": "M5"
+    },
+    "NCR": {
+      "pais": "NIC",
+      "nombre": "Caribe",
+      "macrozona": "M5"
+    },
+    "CRI": {
+      "pais": "CRI",
+      "nombre": "Costarricense general",
+      "macrozona": "M5"
+    },
+    "PAN": {
+      "pais": "PAN",
+      "nombre": "Panameño general",
+      "macrozona": "M6"
+    },
+    "CUB": {
+      "pais": "CUB",
+      "nombre": "Occidente",
+      "macrozona": "M6"
+    },
+    "CCE": {
+      "pais": "CUB",
+      "nombre": "Centro",
+      "macrozona": "M6"
+    },
+    "COR": {
+      "pais": "CUB",
+      "nombre": "Oriente",
+      "macrozona": "M6"
+    },
+    "DNO": {
+      "pais": "DOM",
+      "nombre": "Norte (Cibao)",
+      "macrozona": "M6"
+    },
+    "DSU": {
+      "pais": "DOM",
+      "nombre": "Sur",
+      "macrozona": "M6"
+    },
+    "DCE": {
+      "pais": "DOM",
+      "nombre": "Capital/Este",
+      "macrozona": "M6"
+    },
+    "PRI": {
+      "pais": "PRI",
+      "nombre": "Puertorriqueño",
+      "macrozona": "M6"
+    },
+    "CCO": {
+      "pais": "COL",
+      "nombre": "Costeña",
+      "macrozona": "M6"
+    },
+    "CPA": {
+      "pais": "COL",
+      "nombre": "Paisa",
+      "macrozona": "M7"
+    },
+    "CSA": {
+      "pais": "COL",
+      "nombre": "Santandereana",
+      "macrozona": "M7"
+    },
+    "CLL": {
+      "pais": "COL",
+      "nombre": "Llanera",
+      "macrozona": "M7"
+    },
+    "VAN": {
+      "pais": "VEN",
+      "nombre": "Andina",
+      "macrozona": "M7"
+    },
+    "VCA": {
+      "pais": "VEN",
+      "nombre": "Caribeña",
+      "macrozona": "M6"
+    },
+    "EAN": {
+      "pais": "ECU",
+      "nombre": "Andina Norte",
+      "macrozona": "M7"
+    },
+    "ECO": {
+      "pais": "ECU",
+      "nombre": "Costeña",
+      "macrozona": "M7"
+    },
+    "EAS": {
+      "pais": "ECU",
+      "nombre": "Andina Sur",
+      "macrozona": "M7"
+    },
+    "PCO": {
+      "pais": "PER",
+      "nombre": "Costa",
+      "macrozona": "M7"
+    },
+    "PSI": {
+      "pais": "PER",
+      "nombre": "Sierra",
+      "macrozona": "M7"
+    },
+    "PSE": {
+      "pais": "PER",
+      "nombre": "Selva",
+      "macrozona": "M7"
+    },
+    "BAN": {
+      "pais": "BOL",
+      "nombre": "Andina",
+      "macrozona": "M7"
+    },
+    "BOR": {
+      "pais": "BOL",
+      "nombre": "Oriental",
+      "macrozona": "M9"
+    },
+    "BSU": {
+      "pais": "BOL",
+      "nombre": "Sureña",
+      "macrozona": "M7"
+    },
+    "PUR": {
+      "pais": "PRY",
+      "nombre": "Urbana",
+      "macrozona": "M9"
+    },
+    "PIN": {
+      "pais": "PRY",
+      "nombre": "Interior",
+      "macrozona": "M9"
+    },
+    "CHN": {
+      "pais": "CHL",
+      "nombre": "Norte",
+      "macrozona": "M8"
+    },
+    "CHC": {
+      "pais": "CHL",
+      "nombre": "Central",
+      "macrozona": "M8"
+    },
+    "CHS": {
+      "pais": "CHL",
+      "nombre": "Sur",
+      "macrozona": "M8"
+    },
+    "ABO": {
+      "pais": "ARG",
+      "nombre": "Bonaerense",
+      "macrozona": "M9"
+    },
+    "ALI": {
+      "pais": "ARG",
+      "nombre": "Litoraleña",
+      "macrozona": "M9"
+    },
+    "ACE": {
+      "pais": "ARG",
+      "nombre": "Central",
+      "macrozona": "M9"
+    },
+    "ACU": {
+      "pais": "ARG",
+      "nombre": "Cuyana",
+      "macrozona": "M9"
+    },
+    "ANO": {
+      "pais": "ARG",
+      "nombre": "Noroeste",
+      "macrozona": "M9"
+    },
+    "ADE": {
+      "pais": "ARG",
+      "nombre": "Nordeste",
+      "macrozona": "M9"
+    },
+    "APA": {
+      "pais": "ARG",
+      "nombre": "Patagónica",
+      "macrozona": "M9"
+    },
+    "UUR": {
+      "pais": "URY",
+      "nombre": "Urbana rioplatense",
+      "macrozona": "M9"
+    },
+    "UFN": {
+      "pais": "URY",
+      "nombre": "Fronteriza norte",
+      "macrozona": "M9"
+    }
+  },
+  "orden": {
+    "region": [
+      "NORTEAMÉRICA",
+      "CENTROAMÉRICA",
+      "CARIBE",
+      "SUDAMÉRICA",
+      "EUROPA",
+      "ÁFRICA"
+    ],
+    "pais": [
+      "MEX",
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN",
+      "CUB",
+      "DOM",
+      "PRI",
+      "COL",
+      "VEN",
+      "ECU",
+      "PER",
+      "BOL",
+      "PRY",
+      "CHL",
+      "ARG",
+      "URY",
+      "ESP",
+      "GNQ"
+    ],
+    "macrozona": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6",
+      "M7",
+      "M8",
+      "M9"
+    ],
+    "acento": [
+      "ESN",
+      "ESC",
+      "ESM",
+      "ECA",
+      "GNQ",
+      "MNW",
+      "MNE",
+      "MCE",
+      "MSE",
+      "GOC",
+      "GOR",
+      "SLV",
+      "HNO",
+      "HSU",
+      "HMA",
+      "HTR",
+      "NPA",
+      "NCN",
+      "NCR",
+      "CRI",
+      "CUB",
+      "CCE",
+      "COR",
+      "DNO",
+      "DSU",
+      "DCE",
+      "PRI",
+      "PAN",
+      "CCO",
+      "VCA",
+      "MSC",
+      "CPA",
+      "CSA",
+      "CLL",
+      "VAN",
+      "EAN",
+      "ECO",
+      "EAS",
+      "PCO",
+      "PSI",
+      "PSE",
+      "BAN",
+      "BSU",
+      "CHN",
+      "CHC",
+      "CHS",
+      "ABO",
+      "ALI",
+      "ACE",
+      "ACU",
+      "ANO",
+      "ADE",
+      "APA",
+      "UUR",
+      "UFN",
+      "PUR",
+      "PIN",
+      "BOR"
+    ]
+  }
+}

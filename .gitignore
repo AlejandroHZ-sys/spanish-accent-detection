@@ -8,6 +8,7 @@
 *.csv
 data/*
 !data/README.md
+!data/jerarquia_etiquetas.json
 
 # Entorno e IDE
 .idea/
