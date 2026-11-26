@@ -1,6 +1,6 @@
 # Spanish Accent Detection with Self-Supervised Speech Representations
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Model: XLS-R 300M](https://img.shields.io/badge/model-XLS--R%20300M-orange)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) [![Model: XLS-R 300M](https://img.shields.io/badge/model-XLS--R_300M-orange)](https://huggingface.co/facebook/wav2vec2-xls-r-300m)
 
 Identifies the **country** (21 classes) and **dialect macrozone** (9 classes) of a Spanish speaker from a short recording, and analyzes **regional accent** (58 classes). It uses frozen embeddings from [XLS-R 300M](https://huggingface.co/facebook/wav2vec2-xls-r-300m), lightweight classifiers, and a corpus of spontaneous speech built for this project, evaluated with speaker-disjoint cross-validation.
 
